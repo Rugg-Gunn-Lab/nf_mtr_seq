@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1504690.svg)](https://doi.org/10.5281/zenodo.1504690)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15046900.svg)](https://doi.org/10.5281/zenodo.15046900)
 
 # Nextflow Pipeline for processing scMTR-seq (single-cell Multi-Targets and mRNA sequencing) data
 
